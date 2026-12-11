@@ -1,0 +1,3 @@
+# Netlify: serve the static site straight from site/ (no build step; the generated HTML is committed).
+[build]
+  publish = "site"

@@ -18,7 +18,7 @@ Built so far: **the top header only**, restyled 2026-10-20 to the user's design 
 
 # Requirements
 
-- Localhost only. Not deployed, no remote, no public URL unless the user says otherwise.
+- **Public at https://fnmnventures.com** (user decision 2026-12-11: root of fnmnventures.com, fully public/indexed, after being told the site carries Trooper USA's real name, phone and address). Hosting: Netlify from this project's own Git repo (`netlify.toml` publishes `site/`); DNS at Porkbun. Quote form = Netlify Forms (form name `quote`, honeypot `bot-field`); submissions land in the Netlify dashboard. Canonical/OG/sitemap URLs come from `SITE_URL` in `scripts/build-site.mjs`: change it there if the domain changes.
 - Build only what the user asks for, one piece at a time.
 - Content mirrors the real site's concepts, reworded (not verbatim).
 
