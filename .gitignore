@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+
+# Env / secrets
+.env
+.env.*
+!.env.example
+
+# Build output (adjust once framework is chosen)
+dist/
+build/
+.next/
+out/
+
+# Scratch
+temp/*
+!temp/.gitkeep
+
+# OS / editor
+Thumbs.db
+.DS_Store
+*.log
